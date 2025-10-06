@@ -1,0 +1,11 @@
+[
+    {
+        "preview": false,
+        "result": {
+            "_time": "2024-06-20T10:00:00.000+00:00",
+            "callsite": "NYC",
+            "removeme": "remove me",
+            "message": "Gateway bottomline request: {\"Payload\":\"dHdlbnR5LWVpZ2h0\",\"removefield2\":\"remove field 2\",\"field3\":\"field 3\"} "
+        }
+    }
+]
